@@ -1,8 +1,8 @@
-#[path = "src/logo.rs"]
+#[path = "src/kit/logo.rs"]
 mod logo;
 
 fn main() {
-    println!("cargo:rerun-if-changed=src/logo.rs");
+    println!("cargo:rerun-if-changed=src/kit/logo.rs");
     println!("cargo:rerun-if-changed=build.rs");
 
     let out_dir = std::env::var("OUT_DIR").unwrap();
@@ -18,8 +18,8 @@ fn main() {
     if std::env::var("CARGO_CFG_TARGET_OS").as_deref() == Ok("windows") {
         let mut res = winresource::WindowsResource::new();
         res.set_icon(ico_path.to_str().unwrap());
-        res.set("ProductName", "Harmony Audio");
-        res.set("FileDescription", "Harmony Audio - Bluetooth audio receiver");
+        res.set("ProductName", "Harmony");
+        res.set("FileDescription", "Harmony");
         if let Err(e) = res.compile() {
             // A missing resource compiler only costs us the .exe icon; don't fail the build.
             println!("cargo:warning=could not embed exe icon: {e}");

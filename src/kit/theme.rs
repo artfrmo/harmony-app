@@ -7,6 +7,7 @@ use eframe::egui::{
 use std::sync::Arc;
 
 pub const BG: Color32 = Color32::from_rgb(8, 13, 28); // #080D1C
+pub const SIDEBAR: Color32 = Color32::from_rgb(11, 17, 34);
 pub const SURFACE: Color32 = Color32::from_rgb(15, 22, 41); // #0F1629
 pub const SURFACE_2: Color32 = Color32::from_rgb(22, 32, 58);
 pub const SURFACE_3: Color32 = Color32::from_rgb(30, 42, 74);
@@ -37,13 +38,26 @@ pub mod icon {
     pub const SEARCH: &str = "\u{E721}";
     pub const SPEAKER: &str = "\u{E7F5}";
     pub const HISTORY: &str = "\u{E81C}";
-    pub const DEVICES: &str = "\u{E772}";
     pub const CHECK: &str = "\u{E73E}";
     pub const CLOSE: &str = "\u{E711}";
     pub const WARNING: &str = "\u{E7BA}";
     pub const INFO: &str = "\u{E946}";
     pub const MUSIC: &str = "\u{E8D6}";
     pub const DELETE: &str = "\u{E74D}";
+    pub const HOME: &str = "\u{E80F}";
+    pub const DISPLAY: &str = "\u{E7F4}";
+    pub const DRIVE: &str = "\u{EDA2}";
+    pub const FOLDER: &str = "\u{E8B7}";
+    pub const FILE: &str = "\u{E8A5}";
+    pub const KEYBOARD: &str = "\u{E92E}";
+    pub const GAME: &str = "\u{E7FC}";
+    pub const OPEN: &str = "\u{E8A7}";
+    pub const REFRESH: &str = "\u{E72C}";
+    pub const SAVE: &str = "\u{E74E}";
+    pub const UP: &str = "\u{E74A}";
+    pub const CHART: &str = "\u{E9D2}";
+    pub const TAG: &str = "\u{E8EC}";
+    pub const STOP: &str = "\u{E71A}";
 }
 
 pub fn semibold() -> FontFamily {
